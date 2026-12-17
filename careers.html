@@ -1,0 +1,1204 @@
+<!DOCTYPE html>
+<html lang="en">
+<!-- TO ADD, HIDE OR REOPEN A JOB: search this file for "JOB LISTINGS" and follow the guide there. -->
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Careers — Xtent Innovations</title>
+  <meta name="description" content="Join Xtent Innovations in Kochi. We build robotic systems for remote inspection and maintenance in heavy industry. See our open roles.">
+  <meta property="og:title" content="Careers at Xtent Innovations">
+  <meta property="og:description" content="Build what goes where people can't. See our open roles in Kochi, Kerala.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/logo.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500&family=IBM+Plex+Mono:wght@300;400&display=swap" rel="stylesheet">
+  <style>
+    /* XTENT INNOVATIONS — CAREERS. Palette, type and nav match company.html. */
+    :root {
+      --bg:#F9F9F9; --text:#05070A; --text-2:#0E1525; --navy:#13213C;
+      --silver:#B8BCC6; --grey:#5A606C; --red:#721121; --red-h:#8D1528; --red-bright:#E0607A;
+      --dark-bg:#05070A; --border:rgba(5,7,10,0.08); --border-md:rgba(5,7,10,0.14);
+      --ease:cubic-bezier(0.16,1,0.3,1);
+      --mono:'IBM Plex Mono',monospace; --serif:'Cormorant Garamond',serif;
+    }
+    *,*::before,*::after { box-sizing:border-box; margin:0; padding:0; }
+    html { scroll-behavior:smooth; }
+    body {
+      background:var(--bg); color:var(--text);
+      font-family:'DM Sans',sans-serif; font-weight:300; line-height:1.7;
+      overflow-x:clip; -webkit-font-smoothing:antialiased;
+    }
+    [hidden] { display:none !important; }
+    a:focus-visible, button:focus-visible { outline:2px solid var(--red-bright); outline-offset:4px; }
+    [tabindex="-1"]:focus { outline:none; }
+    .skip { position:absolute; left:-999px; top:0; z-index:200; background:var(--bg); color:var(--red); padding:0.8rem 1.2rem; }
+    .skip:focus { left:0; }
+
+    /* NAV (same as company.html) */
+    nav {
+      position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 0.6rem 4rem;
+      transition: background 0.4s var(--ease), box-shadow 0.4s, padding 0.4s var(--ease);
+    }
+    nav.scrolled {
+      background: rgba(249,249,249,0.92);
+      backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px);
+      box-shadow: 0 1px 0 var(--border); padding: 0.3rem 4rem;
+    }
+    .nav-logo { display: flex; align-items: center; text-decoration: none; }
+    .nav-logo img { height: 110px; width: auto; }
+    .nav-links { display: flex; align-items: center; gap: 2.5rem; list-style: none; }
+    .nav-links a {
+      color: var(--text-2); text-decoration: none;
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 1.1rem; letter-spacing: 0.08em; text-transform: uppercase;
+      transition: color 0.25s;
+    }
+    .nav-links a:hover { color: var(--red); }
+    .nav-links a.active { color: var(--red); }
+    .nav-cta {
+      border: 1px solid var(--red) !important; padding: 0.55rem 1.4rem;
+      color: var(--red) !important;
+      transition: background 0.25s, color 0.25s !important;
+    }
+    .nav-cta:hover { background: var(--red) !important; color: var(--bg) !important; }
+
+    /* SHARED */
+    .container { max-width:1280px; margin:0 auto; padding:0 4rem; }
+    .eye {
+      font-family:var(--mono); font-size:0.78rem; letter-spacing:0.22em; text-transform:uppercase;
+      color:var(--red); margin-bottom:1.4rem; display:flex; align-items:center; gap:0.9rem;
+    }
+    .eye::before { content:''; width:26px; height:1px; background:currentColor; flex-shrink:0; }
+    .hl { font-family:var(--serif); font-weight:300; font-size:clamp(2rem,3.4vw,2.8rem); line-height:1.12; letter-spacing:-0.01em; }
+    .btn {
+      display:inline-block; padding:0.95rem 1.9rem; text-align:center;
+      background:var(--red); color:var(--bg); text-decoration:none; border:1px solid var(--red);
+      font-family:var(--mono); font-size:0.78rem; letter-spacing:0.12em; text-transform:uppercase;
+      transition:background 0.25s;
+    }
+    .btn:hover { background:var(--red-h); }
+    .badge {
+      font-family:var(--mono); font-size:0.7rem; letter-spacing:0.08em; text-transform:uppercase;
+      padding:0.35rem 0.75rem; white-space:nowrap; border:1px solid var(--red); background:var(--red); color:var(--bg);
+    }
+    .grid-bg {
+      border-bottom:1px solid var(--border);
+      background-image:linear-gradient(rgba(5,7,10,0.022) 1px,transparent 1px),linear-gradient(90deg,rgba(5,7,10,0.022) 1px,transparent 1px);
+      background-size:72px 72px;
+    }
+
+    /* HERO */
+    .hero { min-height:100vh; display:flex; align-items:center; overflow:hidden; }
+    .hero .container { width:100%; display:grid; grid-template-columns:1fr 1fr; gap:3rem; align-items:center; padding-top:8rem; padding-bottom:4rem; }
+    .hero h1 { font-family:var(--serif); font-weight:300; font-size:clamp(2.7rem,5.2vw,4.4rem); line-height:1.07; letter-spacing:-0.015em; margin-bottom:1.8rem; text-wrap:balance; }
+    .hero h1 em { font-style:italic; color:var(--navy); }
+    .hero-sub { font-size:1.12rem; line-height:1.7; color:var(--navy); max-width:30rem; margin-bottom:2.4rem; }
+    .hero-sub p + p { margin-top:1rem; }
+    .hero svg { width:100%; height:auto; display:block; }
+    .ln path, .ln ellipse, .ln circle { stroke:var(--navy); stroke-width:1.7; fill:var(--bg); }
+    .ln-dim path { stroke:rgba(19,33,60,0.26); stroke-width:1.2; }
+    .ln-red path, .ln-red circle { stroke:var(--red); stroke-width:2; }
+    .ln-red circle { fill:var(--red); }
+    .hero-text, .hero svg { animation:riseIn 0.9s var(--ease) both; }
+    .hero svg { animation-delay:0.2s; }
+    @keyframes riseIn { from { opacity:0; transform:translateY(16px); } }
+
+    .hero { position:relative; }
+    .hero-text { position:relative; z-index:2; }
+    .hero-photo {
+      position:absolute; top:0; right:0; bottom:0; width:75%;
+      background:url('assets/hero-clean.png') left center / cover no-repeat;
+      -webkit-mask-image:linear-gradient(to right, transparent 5%, rgba(0,0,0,0.3) 25%, black 50%);
+      mask-image:linear-gradient(to right, transparent 5%, rgba(0,0,0,0.3) 25%, black 50%);
+    }
+    @media (max-width:900px) {
+      .hero-photo {
+        width:100%; opacity:0.16;
+        -webkit-mask-image:linear-gradient(to bottom, transparent, rgba(0,0,0,0.4) 40%, black 90%);
+        mask-image:linear-gradient(to bottom, transparent, rgba(0,0,0,0.4) 40%, black 90%);
+      }
+    }
+
+    .band { padding:7rem 0; }
+
+    /* ROLES */
+    .roles-sec { scroll-margin-top:50px; }
+    .roles { display:grid; grid-template-columns:1fr 1fr; gap:1.5rem; margin-top:3rem; list-style:none; }
+    .role-card {
+      height:100%; display:flex; flex-direction:column; align-items:flex-start; gap:1.4rem;
+      padding:2rem; border:1px solid var(--border-md); color:var(--text); text-decoration:none;
+      transition:border-color 0.25s, background 0.25s;
+    }
+    .role-card:hover { border-color:var(--red); background:#fff; }
+    .role-card h3 { font-family:var(--serif); font-weight:500; font-size:1.75rem; line-height:1.15; text-wrap:balance; }
+    .role-card dl { display:grid; grid-template-columns:auto 1fr; gap:0.3rem 1.4rem; font-size:1rem; margin-bottom:auto; }
+    .role-card dd { overflow-wrap:anywhere; }
+    .role-card dt { color:var(--grey); }
+    .role-foot { width:100%; display:flex; justify-content:space-between; align-items:center; gap:1rem; flex-wrap:wrap; }
+    .more { font-family:var(--mono); font-size:0.78rem; letter-spacing:0.06em; text-transform:uppercase; color:var(--red); }
+    .after a { color:var(--red); }
+    .after:not([hidden]) ~ .after { margin-top:1rem; }
+        .after { margin-top:2.5rem; max-width:42rem; color:var(--navy); font-size:1.08rem; }
+
+    /* ROLE PAGE */
+    .page-head { padding:11rem 0 3.5rem; }
+    .page-head h1 { font-family:var(--serif); font-weight:300; font-size:clamp(2.3rem,4.6vw,3.8rem); line-height:1.08; letter-spacing:-0.015em; max-width:20ch; text-wrap:balance; }
+    .back { display:inline-block; margin-bottom:2rem; color:var(--red); font-family:var(--mono); font-size:0.82rem; letter-spacing:0.06em; text-transform:uppercase; text-decoration:none; }
+    .back:hover { color:var(--red-h); text-decoration:underline; text-underline-offset:4px; }
+    .role-body { display:grid; grid-template-columns:minmax(0,1fr) 280px; gap:5rem; padding-top:4rem; padding-bottom:7rem; align-items:start; }
+    .jd section + section { margin-top:3.2rem; }
+    .jd h2 { font-family:var(--serif); font-weight:500; font-size:1.9rem; line-height:1.2; margin-bottom:1rem; }
+    .jd p, .jd li { font-size:1.08rem; color:var(--navy); max-width:68ch; }
+    .jd p + p { margin-top:1rem; }
+    .jd strong { font-weight:500; color:var(--text); }
+    .jd ul { list-style:none; }
+    .jd li { position:relative; padding-left:1.5rem; margin-top:0.7rem; }
+    .jd li::before { content:''; position:absolute; left:0; top:0.85em; width:10px; height:1px; background:var(--red); }
+    .glance { border-top:1px solid var(--border-md); }
+    .glance > div { display:grid; grid-template-columns:10rem 1fr; gap:1.5rem; padding:0.75rem 0; border-bottom:1px solid var(--border); }
+    .glance dt { color:var(--grey); }
+    .glance dd { color:var(--text); font-weight:400; }
+    .apply-box { position:sticky; top:150px; border-top:2px solid var(--red); padding-top:1.4rem; }
+    .apply-box .btn { width:100%; }
+    .apply-box p { font-size:0.98rem; color:var(--navy); margin-bottom:1.2rem; }
+    .apply-box .btn + p { margin:1.2rem 0 0; }
+
+    /* SIMPLE TEXT VIEWS */
+    .plain { padding-top:4rem; padding-bottom:7rem; min-height:45vh; }
+    .plain p { max-width:64ch; font-size:1.1rem; color:var(--navy); margin-bottom:1.2rem; }
+    .plain a:not(.btn) { color:var(--red); }
+
+    /* FOOTER */
+    footer { background:var(--dark-bg); padding:3rem 0; }
+    .foot-inner { display:flex; align-items:center; justify-content:space-between; gap:2rem; }
+    .foot-logo img { height:112px; width:auto; opacity:0.75; display:block; }
+    .foot-nav { display:flex; gap:0.8rem 2rem; list-style:none; flex-wrap:wrap; }
+    .foot-nav a { font-family:var(--mono); font-size:0.9rem; letter-spacing:0.08em; text-transform:uppercase; color:var(--silver); opacity:0.75; text-decoration:none; }
+    .foot-nav a:hover { opacity:1; }
+    .foot-copy { font-family:var(--mono); font-size:0.8rem; color:var(--silver); opacity:0.65; }
+
+    @media (max-width:900px) {
+      nav { padding:0.5rem 1.8rem; } nav.scrolled { padding:0.3rem 1.8rem; }
+      .nav-links { display:none; }
+      .nav-logo img { height:80px; }
+    }
+    /* APPLICATION FORM (fields match contact.html) */
+    .head-note { margin-top:1.4rem; max-width:40rem; font-size:1.12rem; color:var(--navy); }
+    .apply-wrap { padding-top:3.5rem; padding-bottom:6rem; }
+    .form-shell { max-width:820px; background:#fff; border:1px solid var(--border-md); border-radius:4px; padding:2.8rem 2.6rem; box-shadow:0 30px 60px -40px rgba(5,7,10,0.25); }
+    .form-shell h2 { font-family:var(--serif); font-weight:500; font-size:2rem; line-height:1.2; margin:1.6rem 0; }
+    .count { font-family:var(--mono); font-size:0.8rem; letter-spacing:0.04em; color:var(--red); }
+    progress { appearance:none; -webkit-appearance:none; display:block; width:100%; height:4px; border:0; margin:0.7rem 0 1.2rem; background:var(--border-md); }
+    progress::-webkit-progress-bar { background:var(--border-md); }
+    progress::-webkit-progress-value { background:var(--red); transition:width 0.3s var(--ease); }
+    progress::-moz-progress-bar { background:var(--red); }
+    .field { margin-bottom:1.8rem; border:0; min-width:0; }
+    .field > label:not(.tick), .field legend { display:block; font-weight:500; font-size:1.05rem; line-height:1.5; margin-bottom:0.45rem; }
+    .req { color:var(--red); }
+    .hint { font-size:0.98rem; line-height:1.55; color:var(--grey); margin-bottom:0.7rem; }
+    .hint.after-pair { margin:-1rem 0 1.8rem; }
+    .field input:not([type=checkbox]):not([type=radio]), .field select, .field textarea {
+      width:100%; background:var(--bg); color:var(--text); border:1px solid #8A8F9A; border-radius:3px;
+      padding:0.8rem 0.95rem; font:300 1rem/1.6 'DM Sans',sans-serif;
+    }
+    .field textarea { resize:vertical; overflow-y:auto; display:block; }
+    .field input:focus, .field select:focus, .field textarea:focus { outline:2px solid var(--red); outline-offset:0; border-color:var(--red); background:#fff; }
+    .field [aria-invalid=true] { border-color:var(--red-h) !important; }
+    .pair { display:grid; grid-template-columns:1fr 1fr; gap:0 1.4rem; }
+    .tick { display:flex; gap:0.8rem; align-items:flex-start; padding:0.5rem 0; font-size:1.05rem; line-height:1.5; cursor:pointer; }
+    .tick input { width:1.15rem; height:1.15rem; margin-top:0.2rem; flex-shrink:0; accent-color:var(--red); }
+    .group { margin-top:1rem; color:var(--grey); }
+    .err { color:var(--red-h); font-weight:500; font-size:0.98rem; margin-top:0.5rem; }
+    .intro, .terms { border-top:1px solid var(--border-md); border-bottom:1px solid var(--border-md); padding:1.4rem 0; margin-bottom:2rem; color:var(--navy); }
+    .intro p + p { margin-top:0.9rem; }
+    .form-nav { display:flex; justify-content:space-between; gap:1rem; margin-top:2rem; }
+    .form-nav #next { margin-left:auto; }
+    button.btn { cursor:pointer; border-radius:0; }
+    .btn:disabled { opacity:0.55; cursor:default; }
+    .btn-line { background:transparent; color:var(--red); }
+    .btn-line:hover { background:var(--red); color:var(--bg); }
+    .trap { position:absolute; left:-9999px; }
+    #thanks h2 { margin-top:0; }
+    #thanks p { color:var(--navy); margin-bottom:1.8rem; }
+    @media (max-width:600px) { .form-shell { padding:1.8rem 1.2rem; } .form-nav .btn { padding:0.95rem 1.1rem; letter-spacing:0.06em; } .pair { grid-template-columns:1fr; } }
+
+    @media (max-width:1024px) {
+      .container { padding-left:2.5rem; padding-right:2.5rem; }
+      .role-body { grid-template-columns:minmax(0,1fr) 230px; gap:3rem; }
+      .foot-inner { flex-direction:column; text-align:center; }
+      .foot-nav { justify-content:center; }
+    }
+    @media (max-width:768px) {
+      .container { padding-left:1.8rem; padding-right:1.8rem; }
+      .hero .container { grid-template-columns:1fr; gap:2rem; padding-top:7rem; }
+      .hero svg { max-width:420px; }
+      .band { padding:4.5rem 0; }
+      .roles { grid-template-columns:1fr; }
+      .role-card { padding:1.5rem; }
+      .page-head { padding:7rem 0 2.5rem; }
+      .role-body { grid-template-columns:minmax(0,1fr); gap:2.5rem; padding-top:2.5rem; padding-bottom:4rem; }
+      .glance > div { grid-template-columns:7rem 1fr; gap:1rem; }
+      .apply-box.open {
+        position:fixed; top:auto; left:0; right:0; bottom:0; z-index:90; border:0;
+        padding:0.8rem 1.5rem calc(0.8rem + env(safe-area-inset-bottom));
+        background:var(--bg); box-shadow:0 -1px 0 var(--border-md);
+      }
+      .apply-box.open p { display:none; }
+      body.has-bar footer { padding-bottom:7rem; }
+      .foot-logo img { height:84px; }
+    }
+    @media (prefers-reduced-motion:reduce) {
+      html { scroll-behavior:auto; }
+      *,*::before,*::after { animation:none !important; transition:none !important; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main" id="skip">Skip to content</a>
+
+  <nav id="nav" aria-label="Main">
+    <a href="index.html" class="nav-logo"><img src="assets/logo.png" alt="Xtent Innovations"></a>
+    <ul class="nav-links">
+      <li><a href="technology.html">Technology</a></li>
+      <li><a href="industries.html">Industries</a></li>
+      <li><a href="company.html" class="active">Company</a></li>
+      <li><a href="contact.html" class="nav-cta">Strategic Inquiry</a></li>
+    </ul>
+  </nav>
+
+
+  <!-- Keep this line. All job blocks must stay inside it. -->
+  <div id="job-data" hidden>
+
+  <!-- ##################################################################
+
+       JOB LISTINGS: HOW TO UPDATE THIS PAGE
+
+       Each job is one block. It begins with "START OF JOB" and
+       finishes with "END OF JOB". The page builds the job card, the
+       job page and its link from the block. Edit nothing else.
+
+       TO ADD A NEW JOB
+         1. Copy a full block, from its START OF JOB comment to its
+            END OF JOB comment. Copy a similar job, or the blank job
+            at the end of the list.
+         2. Paste it just below this guide. Jobs appear on the page
+            in the same order as they appear here.
+         3. Change the job name in the START and END comments.
+         4. Change the text between the tags. Do not delete the tags.
+         5. Set the flag to data-show="ON".
+
+       TO HIDE A JOB (position filled)
+         Change data-show="ON" to data-show="OFF".
+         Do not delete the block. It is your record of past jobs.
+
+       TO OPEN THE SAME JOB AGAIN
+         Change data-show="OFF" back to data-show="ON".
+
+       USEFUL TO KNOW
+         - New bullet point:  <li>Your text here.</li>
+         - Bold text:         <strong>Your text</strong>
+         - To add a section, write an <h2> heading with a <p> or <ul>
+           below it. To remove one, delete its heading and its text.
+         - Each line under "details" needs a colon, such as
+           "Location: Kochi, Kerala".
+         - The application form lists every job that is ON. You do not
+           need to change the form when you add or hide a job.
+         - The link comes from the job title. "Mechanical Engineer
+           (Robotics)" becomes careers.html#mechanical-engineer-robotics
+           If you change a title, its link changes too.
+         - Hidden jobs do not show on the page, but anyone can read
+           them in the page's source code. Never write salary or
+           other private details in this file.
+
+       ################################################################## -->
+
+    <!-- ==============================================================
+         START OF JOB: Junior Electronics and Embedded Systems Engineer
+         Record:  Posted on: ____   Closed on: ____
+         ============================================================== -->
+    <section class="job" data-show="ON">
+
+      <h1>Junior Electronics &amp; Embedded Systems Engineer</h1>
+
+      <ul class="details">
+        <li>Department: Research &amp; Development (R&amp;D)</li>
+        <li>Location: Kochi, Kerala</li>
+        <li>Job type: Full-time</li>
+        <li>Experience: 0 to 2 years</li>
+        <li>Works with: Founders and the electronics, controls, mechanical and software engineers</li>
+      </ul>
+
+      <h2>The role</h2>
+      <p>You will design, build, test and integrate the electronic hardware and embedded systems that bring our robots to life. The work runs from schematic and PCB layout to firmware, sensor interfacing and hands-on debugging on real prototypes. You will work alongside our electronics, controls, mechanical and software engineers, taking ideas from first concept to a working system in the field.</p>
+
+      <h2>Key responsibilities</h2>
+      <ul>
+        <li>Design electronic circuits and custom PCBs using KiCad, Altium Designer or an equivalent tool.</li>
+        <li>Develop embedded firmware in C/C++ on microcontroller platforms such as STM32, ESP32 and Raspberry Pi.</li>
+        <li>Interface and integrate sensors, actuators and electronic modules.</li>
+        <li>Implement and test wired and wireless communication interfaces, including UART, SPI, I2C, RS232 and CAN.</li>
+        <li>Design and validate power management, voltage regulation, signal conditioning and interfacing circuits.</li>
+        <li>Test, debug and validate hardware at board and system level.</li>
+        <li>Assemble prototypes, integrate them with mechanical and software subsystems, and evaluate their performance.</li>
+        <li>Keep schematics, PCB layouts, test reports and design revisions organised and up to date so the team can always find the current version.</li>
+        <li>Research and evaluate new components and technologies that could improve the product.</li>
+      </ul>
+
+      <h2>Required skills</h2>
+      <ul>
+        <li><strong>Electronics fundamentals:</strong> a working understanding of analog and digital electronics.</li>
+        <li><strong>PCB design:</strong> basic schematic capture and PCB layout skills.</li>
+        <li><strong>Embedded systems:</strong> familiarity with microcontrollers and basic C/C++ programming.</li>
+        <li><strong>Interfacing:</strong> sensor interfacing, data acquisition, and wired and wireless communication protocols.</li>
+        <li><strong>Test and debug:</strong> confident use of oscilloscopes, multimeters and other bench equipment to troubleshoot hardware and firmware issues.</li>
+      </ul>
+
+      <h2>Preferred skills</h2>
+      <ul>
+        <li>Hands-on projects with STM32, ESP32, Arduino or similar platforms.</li>
+        <li>KiCad or other PCB design software.</li>
+        <li>Wireless technologies such as RF, LoRa, Wi-Fi or Bluetooth.</li>
+        <li>Motor drivers, power electronics, ADC/DAC and signal conditioning.</li>
+        <li>Linux-based embedded development and Python scripting.</li>
+        <li>Basic mechanical integration and electromechanical systems.</li>
+        <li>Robotics, automation, IoT or unmanned systems projects.</li>
+      </ul>
+
+      <h2>Eligibility</h2>
+      <ul>
+        <li>Diploma, B.Tech or B.E. in Electronics and Communication, Electronics, Electrical, Instrumentation or a related discipline.</li>
+        <li>Freshers and candidates with up to 2 years of relevant experience are welcome.</li>
+        <li>A record of building things: college projects, competition teams or personal builds count.</li>
+      </ul>
+
+      <!-- Shown in "What we offer", after the words "Grow with the company:" -->
+      <p class="growth">as an early engineer, you are in line to lead the electronics function as the team expands.</p>
+
+    </section>
+    <!-- END OF JOB: Junior Electronics and Embedded Systems Engineer -->
+
+
+    <!-- ==============================================================
+         START OF JOB: Mechanical Engineer (Robotics)
+         Record:  Posted on: ____   Closed on: ____
+         ============================================================== -->
+    <section class="job" data-show="ON">
+
+      <h1>Mechanical Engineer (Robotics)</h1>
+
+      <ul class="details">
+        <li>Department: Research &amp; Development (R&amp;D)</li>
+        <li>Location: Kochi, Kerala</li>
+        <li>Job type: Full-time</li>
+        <li>Experience: 2 to 4 years</li>
+        <li>Works with: Founders and the electronics, controls, mechanical and software engineers</li>
+      </ul>
+
+      <h2>The role</h2>
+      <p>You will own the mechanical design of our robotic systems as they move from proof of concept to a demonstrable prototype in the field. The work runs from CAD modelling and drawings to vendor fabrication, assembly and hands-on testing on real hardware. You will work alongside our electronics, controls and software engineers, taking ideas from first concept to a working system in the field.</p>
+
+      <h2>Key responsibilities</h2>
+      <ul>
+        <li>Model parts and assemblies in SolidWorks or an equivalent tool, such as FreeCAD.</li>
+        <li>Produce complete, fabrication-ready engineering drawings with suitable limits, fits and tolerances.</li>
+        <li>Work directly with machine shops and fabrication vendors: get quotes, explain drawings, follow up on deliveries and inspect what comes back.</li>
+        <li>Review designs early for manufacturability, material choice, cost and strength.</li>
+        <li>Check critical parts for stress and deflection through hand calculations or FEA.</li>
+        <li>Assemble prototypes, integrate them with electronic and software subsystems, and evaluate their performance.</li>
+        <li>Keep design files, drawings, test reports and design revisions organised and up to date so the team can always find the current version.</li>
+        <li>Research and evaluate new materials, processes and components that could improve the product.</li>
+      </ul>
+
+      <h2>Required skills</h2>
+      <ul>
+        <li><strong>CAD modelling:</strong> strong hands-on skill in SolidWorks or an open-source equivalent for parts and assemblies.</li>
+        <li><strong>Engineering drawing:</strong> complete manufacturing drawings that a vendor can build from without further clarification.</li>
+        <li><strong>Vendor fabrication:</strong> personal experience taking parts from drawing to delivered part through outside machine shops or fabricators.</li>
+        <li><strong>Design for manufacture:</strong> you choose process, material and tolerance with cost and strength in mind from the first sketch.</li>
+        <li><strong>Prototyping:</strong> comfortable iterating fast with your hands on real hardware, not only on screen.</li>
+      </ul>
+
+      <h2>Preferred skills</h2>
+      <ul>
+        <li>Limits, fits and tolerances, including GD&amp;T basics.</li>
+        <li>FEA or FEM analysis for stress and deflection.</li>
+        <li>Pneumatic or fluid power systems.</li>
+        <li>Mechanisms, actuators, gearing and bearing selection.</li>
+        <li>Basic electronics integration and electromechanical systems.</li>
+        <li>Robotics, mechatronics, automation or special-purpose machine projects.</li>
+        <li>Work in a startup, R&amp;D lab or other innovation-driven team.</li>
+      </ul>
+
+      <h2>Eligibility</h2>
+      <ul>
+        <li>Diploma, B.Tech or B.E. in Mechanical, Mechatronics, Production, Automobile or a related discipline.</li>
+        <li>Candidates with 2 to 4 years of relevant experience are preferred.</li>
+        <li>A record of building things: college projects, competition teams or personal builds count.</li>
+      </ul>
+
+      <!-- Shown in "What we offer", after the words "Grow with the company:" -->
+      <p class="growth">as our first dedicated mechanical engineer, you are in line to lead the mechanical function as the team expands.</p>
+
+    </section>
+    <!-- END OF JOB: Mechanical Engineer (Robotics) -->
+
+
+    <!-- ==============================================================
+         START OF JOB: Senior Control Systems Engineer
+         Record:  Posted on: ____   Closed on: ____
+         ============================================================== -->
+    <section class="job" data-show="ON">
+
+      <h1>Senior Control Systems Engineer</h1>
+
+      <ul class="details">
+        <li>Department: Research &amp; Development (R&amp;D)</li>
+        <li>Location: Kochi, Kerala</li>
+        <li>Job type: Full-time</li>
+        <li>Experience: 5+ years</li>
+        <li>Works with: Founders and the electronics, controls, mechanical and software engineers</li>
+      </ul>
+
+      <h2>The role</h2>
+      <p>You will own the control architecture of our highly articulated robotic arm end to end, from the dynamic model to the firmware running on the hardware. You will set technical direction for control and motion, mentor junior engineers, and work closely with our software lead on how the arm perceives its surroundings and plans its moves. You will take the system from simulation to working hardware in the field.</p>
+
+      <h2>Key responsibilities</h2>
+      <ul>
+        <li>Define the control architecture: controller hierarchy, loop rates, and the split of work between ROS2, the main computer and the embedded controllers.</li>
+        <li>Lead dynamic modelling of a redundant, multi-joint mechanism, from a simplified control model to a high-fidelity simulation model for validation.</li>
+        <li>Design and validate advanced controllers, such as computed-torque, model predictive and adaptive control, including redundancy resolution.</li>
+        <li>Plan system identification to estimate key physical parameters such as masses, inertias, stiffness and friction.</li>
+        <li>Own the model-based code generation workflow and keep generated code within microcontroller limits.</li>
+        <li>Design the CAN communication map, timing budget and fault handling.</li>
+        <li>Define safety logic: torque and force limits, joint limits, watchdogs, communication timeouts and emergency stop.</li>
+        <li>Own motion planning and trajectory generation, and connect them to the controllers so the arm reaches a target safely and smoothly, working with the software team on SLAM and perception.</li>
+        <li>Review code and models, set test plans, and mentor junior engineers.</li>
+        <li>Keep models, test reports and design revisions organised and up to date so the team can always find the current version.</li>
+      </ul>
+
+      <h2>Required skills</h2>
+      <ul>
+        <li><strong>Modelling and simulation:</strong> expert in MATLAB, Simulink, Simscape Multibody and Embedded Coder, or the Python equivalents, such as python-control, CasADi or do-mpc for control design, Pinocchio or Drake for robot dynamics, and MuJoCo or PyBullet for simulation.</li>
+        <li><strong>Robot dynamics and control:</strong> Lagrangian modelling, computed-torque control, MPC, and adaptive or robust control.</li>
+        <li><strong>Motion planning:</strong>
+          <ul>
+            <li>Forward and inverse kinematics for redundant chains, including Jacobians, null-space methods, and singularity and joint-limit handling.</li>
+            <li>Path planners such as RRT, RRT-Connect, PRM and A*, and optimisation planners such as CHOMP, STOMP or TrajOpt.</li>
+            <li>Collision checking against the environment and the robot itself, using tools such as FCL.</li>
+            <li>Smooth, time-parameterised trajectories that respect velocity, acceleration and jerk limits.</li>
+            <li>Reactive avoidance and replanning when the map changes.</li>
+            <li>Using maps from SLAM, such as occupancy grids or OctoMap, as input to a planner.</li>
+          </ul>
+        </li>
+        <li><strong>Real-time embedded control:</strong> proven work on STM32 or similar microcontrollers, including CAN communication.</li>
+        <li><strong>ROS2 architecture:</strong> nodes, topics, services and hardware interfaces through ros2_control, plus MoveIt 2 and OMPL.</li>
+        <li><strong>Simulation to hardware:</strong> at least one robot you took from simulation to working hardware.</li>
+      </ul>
+
+      <h2>Preferred skills</h2>
+      <ul>
+        <li>Continuum or hyper-redundant robots.</li>
+        <li>Functional safety practice, such as ISO 13849 or IEC 61508.</li>
+        <li>Model-in-the-loop, software-in-the-loop and hardware-in-the-loop testing.</li>
+        <li>Simulation in Gazebo or Isaac Sim.</li>
+        <li>C++ and Python for robotics software.</li>
+        <li>Publications or patents in robot control or motion planning.</li>
+      </ul>
+
+      <h2>Eligibility</h2>
+      <ul>
+        <li>Master's or PhD in control systems, robotics, mechatronics or a related discipline, or equivalent industry experience.</li>
+        <li>5 or more years of hands-on experience in robot control and motion planning.</li>
+        <li>A record of building things: a robot you brought up on real hardware, and can explain what failed and how you fixed it.</li>
+      </ul>
+
+      <!-- Shown in "What we offer", after the words "Grow with the company:" -->
+      <p class="growth">as our senior controls engineer, you are in line to lead the control and motion function as the team expands.</p>
+
+    </section>
+    <!-- END OF JOB: Senior Control Systems Engineer -->
+
+
+    <!-- ==============================================================
+         START OF JOB: Junior Control Systems Engineer
+         Record:  Posted on: ____   Closed on: ____
+         ============================================================== -->
+    <section class="job" data-show="ON">
+
+      <h1>Junior Control Systems Engineer</h1>
+
+      <ul class="details">
+        <li>Department: Research &amp; Development (R&amp;D)</li>
+        <li>Location: Kochi, Kerala</li>
+        <li>Job type: Full-time</li>
+        <li>Experience: 0 to 2 years</li>
+        <li>Works with: Founders and the electronics, controls, mechanical and software engineers</li>
+      </ul>
+
+      <h2>The role</h2>
+      <p>You will build and test parts of our robotic arm's control and motion system under the guidance of our senior control systems engineer. The work runs across simulation, code generation, firmware and bench testing on real hardware. You will work alongside our electronics, mechanical and software engineers, and grow quickly by owning well-defined pieces of a hard problem.</p>
+
+      <h2>Key responsibilities</h2>
+      <ul>
+        <li>Build and update multibody simulation subsystems: joints, links, springs and actuation models.</li>
+        <li>Implement and tune PID and computed-torque controllers, and report results from simulation runs.</li>
+        <li>Run parameter estimation experiments and log data from the test rig.</li>
+        <li>Generate C code for given subsystems and flash it to STM32 and AVR microcontroller boards.</li>
+        <li>Write and debug firmware modules: encoder reading, motor PWM, and CAN send and receive.</li>
+        <li>Help build and test ROS2 nodes for telemetry and commands.</li>
+        <li>Support motion planning work: implement and test kinematics, and run planning and trajectory tests in simulation.</li>
+        <li>Run bench safety checks on joint limits, watchdogs, communication timeouts and emergency stop.</li>
+        <li>Help set up and wire test rigs with the electronics and mechanical team.</li>
+        <li>Keep models, code and test results documented and under version control so the team can always find the current version.</li>
+      </ul>
+
+      <h2>Required skills</h2>
+      <ul>
+        <li><strong>Modelling and simulation:</strong> MATLAB and Simulink with working knowledge of Simscape, or Python equivalents such as python-control, and MuJoCo or PyBullet for simulation.</li>
+        <li><strong>Control fundamentals:</strong> PID, state space, stability and frequency response.</li>
+        <li><strong>Robotics fundamentals:</strong> basics of robot kinematics and dynamics, including forward and inverse kinematics.</li>
+        <li><strong>Embedded programming:</strong> embedded C on a microcontroller, such as STM32 HAL, Arduino/AVR or similar.</li>
+        <li><strong>Tools:</strong> Git and basic Linux.</li>
+      </ul>
+
+      <h2>Preferred skills</h2>
+      <ul>
+        <li>Embedded Coder or other code generation experience.</li>
+        <li>CAN bus, ROS2 or Python.</li>
+        <li>Exposure to motion planning: MoveIt 2, OMPL, or planners such as RRT or A*.</li>
+        <li>Hands-on work with motors, encoders, drivers or cable mechanisms.</li>
+        <li>Data logging and analysis for system identification, in MATLAB or Python.</li>
+        <li>Robotics competitions, college robot builds or open-source robotics contributions.</li>
+      </ul>
+
+      <h2>Eligibility</h2>
+      <ul>
+        <li>B.Tech, B.E. or M.Tech in Mechatronics, Electrical, Electronics, Mechanical, Robotics or a related discipline.</li>
+        <li>Freshers and candidates with up to 2 years of relevant experience are welcome, as are candidates with a strong final-year or master's project in robotics or controls.</li>
+        <li>A record of building things: college projects, competition teams or personal builds count.</li>
+      </ul>
+
+      <!-- Shown in "What we offer", after the words "Grow with the company:" -->
+      <p class="growth">take on larger parts of the control and motion system as you prove yourself, with a path to senior roles as the team expands.</p>
+
+    </section>
+    <!-- END OF JOB: Junior Control Systems Engineer -->
+
+
+    <!-- ==============================================================
+         START OF JOB: BLANK JOB TO COPY (always keep this one OFF)
+         Record:  Posted on: ____   Closed on: ____
+         ============================================================== -->
+    <section class="job" data-show="OFF">
+
+      <h1>Job title here</h1>
+
+      <ul class="details">
+        <li>Department: Department name</li>
+        <li>Location: Kochi, Kerala</li>
+        <li>Job type: Full-time</li>
+        <li>Experience: 0 to 2 years</li>
+        <li>Works with: Founders and the team</li>
+      </ul>
+
+      <h2>The role</h2>
+      <p>Write two or three sentences about the role here.</p>
+
+      <h2>Key responsibilities</h2>
+      <ul>
+        <li>First responsibility.</li>
+        <li>Second responsibility.</li>
+      </ul>
+
+      <h2>Required skills</h2>
+      <ul>
+        <li><strong>Skill name:</strong> short description.</li>
+        <li><strong>Skill name:</strong> short description.</li>
+      </ul>
+
+      <h2>Preferred skills</h2>
+      <ul>
+        <li>First preferred skill.</li>
+        <li>Second preferred skill.</li>
+      </ul>
+
+      <h2>Eligibility</h2>
+      <ul>
+        <li>Degree or background needed.</li>
+        <li>Years of experience needed.</li>
+      </ul>
+
+      <!-- Shown in "What we offer", after the words "Grow with the company:" -->
+      <p class="growth">write how this person can grow at Xtent.</p>
+
+    </section>
+    <!-- END OF JOB: BLANK JOB TO COPY (always keep this one OFF) -->
+
+
+    <!-- ==============================================================
+         TEXT SHOWN ON EVERY JOB PAGE. A change here changes all jobs.
+         ============================================================== -->
+    <section id="job-common">
+
+      <h2>What we offer</h2>
+      <ul>
+        <li><strong>Real, end-to-end work:</strong> design, build, test and field trials on a product headed for industrial customers, not one narrow slice of it.</li>
+        <li class="growth-here"></li>
+        <li><strong>Hard, meaningful problems:</strong> heavy-industry robotics, a field with few teams in India.</li>
+        <li><strong>A growing ecosystem:</strong> exposure to industrial customers and Kerala's hardware startup community.</li>
+      </ul>
+
+      <h2>How to apply</h2>
+      <p>Click <strong>Apply now</strong> on this page and fill in the application form. Upload your CV, and add examples of your past work in the form. Please leave out anything confidential from past employers.</p>
+      <p>Our process: a short call, a practical exercise, a technical conversation with the founders, then a meet-the-team session. We read every application ourselves, so it may take us some time to respond.</p>
+
+    </section>
+
+  </div>
+  <!-- ################### END OF JOB LISTINGS ################### -->
+
+  <main id="main" tabindex="-1">
+
+    <!-- ════════ CAREERS HOME ════════ -->
+    <div id="view-home">
+      <section class="hero grid-bg">
+        <div class="container">
+          <div class="hero-text">
+            <p class="eye">Careers at Xtent</p>
+            <h1 tabindex="-1">Join us <em>early</em> and <em>grow</em> with us.</h1>
+            <div class="hero-sub">
+              <p>Build what goes where people can't. We are a small team based in Kochi, making robots that inspect and maintain heavy industry from a safe distance.</p>
+              <p>Working with us, you get real responsibility from day one. You work directly with robotics PhDs and build your career on what you learn from them. You will join a dedicated team that is pushing the boundaries of robotics, to keep people out of dangerous places.</p>
+            </div>
+            <a href="#roles" class="btn">See all roles</a>
+          </div>
+          <div class="hero-photo"></div>
+        </div>
+      </section>
+
+      <section class="band roles-sec" id="roles">
+        <div class="container">
+          <h2 class="hl">Our roles</h2>
+          <ul class="roles" id="role-list"></ul>
+          <noscript><p class="after">Please turn on JavaScript in your browser to see our roles.</p></noscript>
+          <p class="after" id="no-roles" hidden>We have no open roles at the moment. Please check this page again for future openings.</p>
+          <p class="after">Is your field not listed? We also welcome people from business, management and other fields. <a href="#apply/other">Send an open application</a></p>
+          <p class="after" id="roles-note">We read every application ourselves, so it may take us some time to respond. Please wait to hear from us.</p>
+        </div>
+      </section>
+    </div>
+
+    <!-- ════════ ROLE PAGE (filled from JOB LISTINGS above) ════════ -->
+    <div id="view-role" hidden></div>
+
+    <!-- ════════ APPLICATION FORM ════════
+         To change a question, edit its text here. Keep each id and name as it is,
+         because the Google script uses them. -->
+    <div id="view-apply" hidden>
+      <header class="page-head grid-bg"><div class="container">
+        <a class="back" href="#roles">&larr; All roles</a>
+        <h1 tabindex="-1">Apply to Xtent</h1>
+        <p class="head-note">This form has six short steps. Please keep your CV ready as a PDF. You can go back to any step without losing your answers.</p>
+      </div></header>
+      <div class="container apply-wrap">
+        <form id="apply-form" class="form-shell" novalidate>
+          <p class="count" id="step-count" aria-live="polite"></p>
+          <progress id="step-bar" max="6" value="1" aria-labelledby="step-count"></progress>
+          <p class="hint">Fields marked <span class="req">*</span> are required.</p>
+
+          <section class="step" data-title="Role">
+            <h2 tabindex="-1">Role</h2>
+            <fieldset class="field" id="roles" aria-describedby="roles-err">
+              <legend>Which role or roles are you applying for? <span class="req" aria-hidden="true">*</span></legend>
+              <p class="hint">You can select more than one.</p>
+              <div id="open-role-boxes"></div>
+              <p class="group">Other fields</p>
+              <label class="tick"><input type="checkbox" name="roles" value="Business"> Business</label>
+              <label class="tick"><input type="checkbox" name="roles" value="Management"> Management</label>
+              <label class="tick"><input type="checkbox" name="roles" value="Other field" id="other-tick"> Another field</label>
+              <p class="err" id="roles-err" hidden></p>
+            </fieldset>
+            <div id="other-box" hidden>
+            <div class="field">
+              <label for="other_field">Which field would you like to work in? <span class="req" aria-hidden="true">*</span></label>
+              <input id="other_field" name="other_field" aria-describedby="other_field-err" required type="text">
+              <p class="err" id="other_field-err" hidden></p>
+            </div>
+            </div>
+          </section>
+
+          <section class="step" data-title="Personal details" hidden>
+            <h2 tabindex="-1">Personal details</h2>
+            <div class="field">
+              <label for="name">Full name <span class="req" aria-hidden="true">*</span></label>
+              <input id="name" name="name" aria-describedby="name-err" required type="text" autocomplete="name">
+              <p class="err" id="name-err" hidden></p>
+            </div>
+            <div class="pair">
+            <div class="field">
+              <label for="email">Email <span class="req" aria-hidden="true">*</span></label>
+              <input id="email" name="email" aria-describedby="email-err" required type="email" autocomplete="email">
+              <p class="err" id="email-err" hidden></p>
+            </div>
+            <div class="field">
+              <label for="phone">Phone, with country code <span class="req" aria-hidden="true">*</span></label>
+              <input id="phone" name="phone" aria-describedby="phone-err" required type="tel" autocomplete="tel" placeholder="+91 ">
+              <p class="err" id="phone-err" hidden></p>
+            </div>
+            </div>
+            <div class="field">
+              <label for="city">Current city <span class="req" aria-hidden="true">*</span></label>
+              <input id="city" name="city" aria-describedby="city-err" required type="text" autocomplete="address-level2">
+              <p class="err" id="city-err" hidden></p>
+            </div>
+            <fieldset class="field" id="kochi" aria-describedby="kochi-err">
+              <legend>Are you willing to work from Kochi? <span class="req" aria-hidden="true">*</span></legend>
+              <label class="tick"><input type="radio" name="kochi" value="Yes"> Yes</label>
+              <label class="tick"><input type="radio" name="kochi" value="No"> No</label>
+              <p class="err" id="kochi-err" hidden></p>
+            </fieldset>
+            <div class="field">
+              <label for="joining">Earliest joining date <span class="req" aria-hidden="true">*</span></label>
+              <input id="joining" name="joining" aria-describedby="joining-err" required type="date">
+              <p class="err" id="joining-err" hidden></p>
+            </div>
+            <div class="pair">
+            <div class="field">
+              <label for="salary_now">Current salary (optional)</label>
+              <input id="salary_now" name="salary_now" aria-describedby="salary_now-err" type="text">
+              <p class="err" id="salary_now-err" hidden></p>
+            </div>
+            <div class="field">
+              <label for="salary_expected">Expected salary (optional)</label>
+              <input id="salary_expected" name="salary_expected" aria-describedby="salary_expected-err" type="text">
+              <p class="err" id="salary_expected-err" hidden></p>
+            </div>
+            </div>
+            <p class="hint after-pair">Only our hiring team sees your salary details.</p>
+            <div class="field">
+              <label for="source">How did you hear about this role? <span class="req" aria-hidden="true">*</span></label>
+              <select id="source" name="source" aria-describedby="source-err" required><option value="">Select one</option><option>LinkedIn</option><option>Job board</option><option>College</option><option>Friend or referral</option><option>Other</option></select>
+              <p class="err" id="source-err" hidden></p>
+            </div>
+          </section>
+
+          <section class="step" data-title="Professional details" hidden>
+            <h2 tabindex="-1">Professional details</h2>
+            <div class="field">
+              <label for="qualification">Highest qualification <span class="req" aria-hidden="true">*</span></label>
+              <p class="hint" id="qualification-hint">Please include your degree, discipline, institute, and year of graduation or expected year.</p>
+              <textarea id="qualification" name="qualification" aria-describedby="qualification-hint qualification-err" required rows="3"></textarea>
+              <p class="err" id="qualification-err" hidden></p>
+            </div>
+            <div class="field">
+              <label for="experience">Relevant experience <span class="req" aria-hidden="true">*</span></label>
+              <select id="experience" name="experience" aria-describedby="experience-err" required><option value="">Select one</option><option>Fresher</option><option>Under 1 year</option><option>1 to 2 years</option><option>2 to 5 years</option><option>5 years or more</option></select>
+              <p class="err" id="experience-err" hidden></p>
+            </div>
+            <div class="field">
+              <label for="current_role">Current or most recent role and organisation (optional)</label>
+              <input id="current_role" name="current_role" aria-describedby="current_role-err" type="text">
+              <p class="err" id="current_role-err" hidden></p>
+            </div>
+            <div class="field">
+              <label for="skills">Key skills <span class="req" aria-hidden="true">*</span></label>
+              <p class="hint" id="skills-hint">Please refer to the job description for the skills the role needs. Start with the skill you are best at, and continue in order of proficiency. If you have other skills that could be useful in this role but are not in the job description, please add them too.</p>
+              <textarea id="skills" name="skills" aria-describedby="skills-hint skills-err" required rows="6"></textarea>
+              <p class="err" id="skills-err" hidden></p>
+            </div>
+            <div class="field">
+              <label for="projects">Projects you owned from start to finish <span class="req" aria-hidden="true">*</span></label>
+              <p class="hint" id="projects-hint">Tell us about one or more projects. What was the goal, what did you do, and what was the result? College and personal projects count. Write as much as you wish, but please leave out any confidential details.</p>
+              <textarea id="projects" name="projects" aria-describedby="projects-hint projects-err" required rows="14"></textarea>
+              <p class="err" id="projects-err" hidden></p>
+            </div>
+            <div class="field">
+              <label for="links">LinkedIn, GitHub or portfolio links (optional)</label>
+              <textarea id="links" name="links" aria-describedby="links-err" rows="2"></textarea>
+              <p class="err" id="links-err" hidden></p>
+            </div>
+          </section>
+
+          <section class="step" data-title="About you" hidden>
+            <h2 tabindex="-1">About you</h2>
+            <div class="intro">
+              <p>Your CV tells us what you have done. This section helps us understand who you are.</p>
+              <p>Xtent is a young company, and each person who joins makes a real difference to it. We hope to work with people who want to stay and grow with us for the long term. So we would like to know you better, and find out whether we suit each other.</p>
+              <p>These questions are not mandatory, but we highly appreciate your answers. They help us evaluate your application. Please be open and candid. There are no right or wrong answers.</p>
+            </div>
+            <div class="field">
+              <label for="q_why_xtent">What excites you about Xtent, and why does this role interest you?</label>
+              <textarea id="q_why_xtent" name="q_why_xtent" aria-describedby="q_why_xtent-err" rows="5"></textarea>
+              <p class="err" id="q_why_xtent-err" hidden></p>
+            </div>
+            <div class="field">
+              <label for="q_why_startup">Why do you want to join an early-stage robotics startup rather than an established company, given that it comes with tight deadlines, uncertainty and added responsibilities?</label>
+              <textarea id="q_why_startup" name="q_why_startup" aria-describedby="q_why_startup-err" rows="5"></textarea>
+              <p class="err" id="q_why_startup-err" hidden></p>
+            </div>
+            <div class="field">
+              <label for="q_grow">What kind of role would you like to grow into at a company like Xtent?</label>
+              <textarea id="q_grow" name="q_grow" aria-describedby="q_grow-err" rows="5"></textarea>
+              <p class="err" id="q_grow-err" hidden></p>
+            </div>
+            <div class="field">
+              <label for="q_conditions">What would your ideal working conditions look like in the years ahead?</label>
+              <p class="hint" id="q_conditions-hint">For example, think about the kind of work, the team, the pace and the place.</p>
+              <textarea id="q_conditions" name="q_conditions" aria-describedby="q_conditions-hint q_conditions-err" rows="5"></textarea>
+              <p class="err" id="q_conditions-err" hidden></p>
+            </div>
+            <div class="field">
+              <label for="q_outside">What do you enjoy doing outside work? Tell us about a hobby or a side project.</label>
+              <textarea id="q_outside" name="q_outside" aria-describedby="q_outside-err" rows="5"></textarea>
+              <p class="err" id="q_outside-err" hidden></p>
+            </div>
+            <div class="field">
+              <label for="q_learned">What is something you learned recently, either by teaching yourself or simply out of curiosity? How did you go about it?</label>
+              <textarea id="q_learned" name="q_learned" aria-describedby="q_learned-err" rows="5"></textarea>
+              <p class="err" id="q_learned-err" hidden></p>
+            </div>
+          </section>
+
+          <section class="step" data-title="CV and other files" hidden>
+            <h2 tabindex="-1">CV and other files</h2>
+            <div class="field">
+              <label for="cv">CV <span class="req" aria-hidden="true">*</span></label>
+              <p class="hint" id="cv-hint">PDF only, up to 5 MB.</p>
+              <input id="cv" name="cv" aria-describedby="cv-hint cv-err" required type="file" accept=".pdf,application/pdf">
+              <p class="err" id="cv-err" hidden></p>
+            </div>
+            <div class="field">
+              <label for="files">Examples of past work (optional)</label>
+              <p class="hint" id="files-hint">PDF, JPG or PNG. Up to 3 files of 5 MB each. Please select them together, and leave out anything confidential from past employers.</p>
+              <input id="files" name="files" aria-describedby="files-hint files-err" type="file" multiple accept=".pdf,.jpg,.jpeg,.png">
+              <p class="err" id="files-err" hidden></p>
+            </div>
+            <div class="field">
+              <label for="more">Anything else you would like to tell us? (optional)</label>
+              <textarea id="more" name="more" aria-describedby="more-err" rows="5"></textarea>
+              <p class="err" id="more-err" hidden></p>
+            </div>
+          </section>
+
+          <section class="step" data-title="Consent and submit" hidden>
+            <h2 tabindex="-1">Consent and submit</h2>
+            <p class="terms">By submitting this application, I confirm that the information I have given is accurate. I consent to Xtent Innovations storing and processing my personal data and CV for recruitment. Xtent may keep my application for up to 24 months. I can ask Xtent to withdraw or delete my data at any time through the contact page. I understand that submitting an application does not guarantee an interview or an offer.</p>
+            <div class="field">
+              <label class="tick"><input type="checkbox" id="consent" name="consent" value="Yes" required aria-describedby="consent-err"> <span>I have read and agree to the terms above. <span class="req" aria-hidden="true">*</span></span></label>
+              <p class="err" id="consent-err" hidden></p>
+            </div>
+            <label class="tick"><input type="checkbox" id="future" name="future" value="Yes"> <span>Xtent may contact me about future openings that match my profile. (optional)</span></label>
+          </section>
+
+          <div class="trap" aria-hidden="true"><label>Leave this empty <input type="text" id="trap" tabindex="-1" autocomplete="off"></label></div>
+          <p class="err" id="send-err" role="alert" hidden></p>
+          <div class="form-nav">
+            <button type="button" class="btn btn-line" id="prev" hidden>Back</button>
+            <button type="submit" class="btn" id="next">Next</button>
+          </div>
+        </form>
+        <div class="form-shell" id="thanks" hidden>
+          <h2 tabindex="-1">Thank you for applying to Xtent Innovations.</h2>
+          <p>We read every application ourselves, so it may take us some time to respond. Please wait for a communication from us. If your profile matches what we need, we will be in touch about next steps.</p>
+          <a class="btn" href="#roles">Back to careers</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- ════════ PRIVACY NOTICE ════════ -->
+    <div id="view-privacy" hidden>
+      <header class="page-head grid-bg"><div class="container">
+        <a class="back" href="#roles">&larr; All roles</a>
+        <h1 tabindex="-1">Privacy notice for applicants</h1>
+      </div></header>
+      <div class="container plain">
+        <p>When you apply, Xtent Innovations stores and processes your personal data and CV for recruitment.</p>
+        <p>We may keep your application for up to 24 months. If you agree to it in the form, we may contact you about future openings that match your profile.</p>
+        <p>We store applications in our company's Google account. Only our hiring team can open them.</p>
+        <p>You can ask us to withdraw or delete your data at any time. Please write to the email address on our <a href="contact.html">contact page</a>.</p>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container foot-inner">
+      <a href="index.html" class="foot-logo"><img src="assets/logo-paths-white.svg" alt="Xtent Innovations"></a>
+      <ul class="foot-nav">
+        <li><a href="technology.html">Technology</a></li>
+        <li><a href="industries.html">Industries</a></li>
+        <li><a href="company.html">Company</a></li>
+        <li><a href="careers.html">Careers</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="#privacy">Privacy</a></li>
+      </ul>
+      <p class="foot-copy">&copy; 2026 Xtent Innovations Pvt. Ltd.</p>
+    </div>
+  </footer>
+
+  <script>
+    /* APPLICATION FORM: paste the Web app URL from the Google script between the quotes.
+       It looks like https://script.google.com/macros/s/....../exec */
+    const FORM_URL = "https://script.google.com/macros/s/AKfycbx7nOYFLjdflmcI_Za25cIOSh8cZP3tU5z45Y0MWdVpfEZVGTPBUWy-ySol7HCuuMs/exec";
+
+    /* You do not need to edit anything below to change jobs. See JOB LISTINGS above. */
+    const $ = id => document.getElementById(id);
+    const slugify = t => t.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+
+    /* Read every job block. Jobs that are ON get their link names first. */
+    const used = {};
+    const JOBS = [...document.querySelectorAll('#job-data .job')].map(el => {
+      const details = [...el.querySelectorAll('.details li')].map(li => {
+        const [k, ...v] = li.innerHTML.split(':');
+        return [k.trim(), v.join(':').trim()];
+      });
+      return {
+        el, details,
+        title: el.querySelector('h1').textContent.trim(),
+        on: (el.dataset.show || '').trim().toUpperCase() === 'ON'
+      };
+    });
+    [...JOBS.filter(j => j.on), ...JOBS.filter(j => !j.on)].forEach(j => {
+      const s = slugify(j.title);
+      used[s] = (used[s] || 0) + 1;
+      j.slug = used[s] > 1 ? s + '-' + used[s] : s;
+    });
+    const OPEN = JOBS.filter(j => j.on);
+    const esc = t => t.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+
+    /* Job cards */
+    $('role-list').innerHTML = OPEN.map(j => `
+      <li><a class="role-card" href="#${j.slug}">
+        <h3>${esc(j.title)}</h3>
+        <dl>${j.details.filter(([k]) => ['department','location','experience'].includes(k.toLowerCase())).map(([k, v]) => `<dt>${k}</dt><dd>${v}</dd>`).join('')}</dl>
+        <span class="role-foot"><span class="badge">Apply now</span><span class="more">Read more &rarr;</span></span>
+      </a></li>`).join('');
+    $('role-list').hidden = !OPEN.length;
+    $('no-roles').hidden = OPEN.length > 0;
+    $('roles-note').hidden = !OPEN.length;
+
+    /* Turns "heading, text, heading, text" into page sections */
+    function sections(el) {
+      const out = [];
+      [...el.children].forEach(n => {
+        if (n.matches('h1, .details, .growth')) return;
+        if (n.matches('h2') || !out.length) out.push(document.createElement('section'));
+        out[out.length - 1].append(n.cloneNode(true));
+      });
+      return out;
+    }
+
+    function renderRole(j) {
+      const head = `
+        <header class="page-head grid-bg"><div class="container">
+          <a class="back" href="#roles">&larr; All roles</a>
+          <h1 tabindex="-1">${esc(j.title)}</h1>
+        </div></header>`;
+      if (!j.on) {
+        $('view-role').innerHTML = head + `<div class="container plain">
+          <p>Applications for this role are now closed. Thank you for your interest. Please check our careers page for future openings.</p>
+          <a class="btn" href="#roles">See all roles</a></div>`;
+        return;
+      }
+      $('view-role').innerHTML = head + `
+        <div class="container role-body"><div class="jd">
+          <section><h2>Role at a glance</h2><dl class="glance">${[['Position', esc(j.title)], ...j.details].map(([k, v]) => `<div><dt>${k}</dt><dd>${v}</dd></div>`).join('')}</dl></section>
+        </div>
+        <aside class="apply-box open" aria-label="Apply"><a class="btn" href="#apply/${j.slug}">Apply now</a><p>We read every application ourselves, so it may take us some time to respond.</p></aside></div>`;
+      const jd = $('view-role').querySelector('.jd');
+      jd.append(...sections(j.el), ...sections($('job-common')));
+      const slot = jd.querySelector('.growth-here'), growth = j.el.querySelector('.growth');
+      if (slot && growth && growth.textContent.trim()) slot.innerHTML = '<strong>Grow with the company:</strong> ' + growth.innerHTML;
+      else if (slot) slot.remove();
+    }
+
+    /* Shows the right view for the address: #role-name, #apply/role-name, #privacy, or the careers home. */
+    function route(first) {
+      const [a, b] = decodeURIComponent(location.hash.slice(1)).split('/');
+      const role = JOBS.find(j => j.slug === a);
+      const view = role ? 'role' : a === 'apply' ? 'apply' : a === 'privacy' ? 'privacy' : 'home';
+      ['home','role','apply','privacy'].forEach(v => $('view-' + v).hidden = v !== view);
+      document.body.classList.toggle('has-bar', !!role && role.on);
+      let name = 'Careers';
+      if (role) { renderRole(role); name = role.title; }
+      if (view === 'apply') {
+        openForm(b);
+        name = 'Apply';
+      }
+      if (view === 'privacy') name = 'Privacy notice for applicants';
+      document.title = name + ' — Xtent Innovations';
+      if (view === 'home') {
+        if (a === 'roles') $('roles').scrollIntoView();
+        else if (first !== true) scrollTo({ top: 0, behavior: 'instant' });
+      } else {
+        scrollTo({ top: 0, behavior: 'instant' });
+        if (first !== true) $('view-' + view).querySelector('h1').focus({ preventScroll: true });
+      }
+    }
+
+    /* ── Application form ── */
+    const form = $('apply-form'), steps = [...form.querySelectorAll('.step')];
+    const MB5 = 5 * 1024 * 1024, DRAFT = 'xtent-application';
+    const newId = () => Date.now().toString(36) + '-' + [...crypto.getRandomValues(new Uint8Array(12))].map(x => x.toString(16).padStart(2, '0')).join('');
+    let step = 0, appId = newId(), sending = false;
+
+    $('open-role-boxes').innerHTML = OPEN.map(j =>
+      `<label class="tick"><input type="checkbox" name="roles" value="${esc(j.title).replace(/"/g, '&quot;')}" data-slug="${j.slug}"> ${esc(j.title)}</label>`).join('');
+    const now = new Date();
+    $('joining').min = new Date(now - now.getTimezoneOffset() * 60000).toISOString().slice(0, 10);
+
+    const boxes = () => [...form.querySelectorAll('[name=roles]')];
+    const textFields = () => [...form.querySelectorAll('input[name]:not([type=file]):not([type=checkbox]):not([type=radio]), select, textarea')];
+    const showOther = () => { $('other-box').hidden = !$('other-tick').checked; };
+
+    function showStep(n, focus) {
+      step = n;
+      steps.forEach((el, i) => el.hidden = i !== n);
+      $('step-count').textContent = `Step ${n + 1} of ${steps.length}: ${steps[n].dataset.title}`;
+      $('step-bar').value = n + 1;
+      $('prev').hidden = n === 0;
+      $('next').textContent = n === steps.length - 1 ? 'Submit application' : 'Next';
+      $('send-err').hidden = true;
+      if (focus) {
+        scrollTo({ top: form.getBoundingClientRect().top + scrollY - 140, behavior: 'instant' });
+        steps[n].querySelector('h2').focus({ preventScroll: true });
+      }
+    }
+
+    /* Answers are kept in this browser tab only, so a page refresh does not lose them. Files are not kept. */
+    function saveDraft() {
+      const d = { id: appId, roles: boxes().filter(x => x.checked).map(x => x.value), kochi: (form.querySelector('[name=kochi]:checked') || {}).value, text: {} };
+      textFields().forEach(f => d.text[f.id] = f.value);
+      try { sessionStorage.setItem(DRAFT, JSON.stringify(d)); } catch (e) {}
+    }
+    function loadDraft() {
+      try {
+        const d = JSON.parse(sessionStorage.getItem(DRAFT));
+        if (!d) return;
+        appId = d.id;
+        boxes().forEach(x => x.checked = d.roles.includes(x.value));
+        form.querySelectorAll('[name=kochi]').forEach(x => x.checked = x.value === d.kochi);
+        textFields().forEach(f => f.value = d.text[f.id] || '');
+      } catch (e) {}
+      showOther();
+    }
+
+    function openForm(slug) {
+      $('thanks').hidden = true;
+      form.hidden = false;
+      const box = slug === 'other' ? $('other-tick') : slug && boxes().find(x => x.dataset.slug === slug);
+      if (box && !sending) { box.checked = true; showOther(); saveDraft(); }
+      if (!sending) showStep(0);
+    }
+
+    function setError(id, msg) {
+      $(id + '-err').textContent = msg || '';
+      $(id + '-err').hidden = !msg;
+      const el = $(id);
+      if (el.tagName !== 'FIELDSET') msg ? el.setAttribute('aria-invalid', 'true') : el.removeAttribute('aria-invalid');
+      return !msg;
+    }
+    function problem(f) {
+      const v = f.value.trim();
+      if (f.type === 'checkbox') return f.required && !f.checked ? 'Please tick this box to continue.' : '';
+      if (f.type === 'date' && f.validity.badInput) return 'Please enter a complete date.';
+      if (f.required && !v) return f.type === 'file' ? 'Please add your CV.' : 'Please fill in this field.';
+      if (f.id === 'email' && !/^[^\s@,;<>]+@[^\s@,;<>]+\.[^\s@,;<>]+$/.test(v)) return 'Please enter a full email address, such as name@example.com.';
+      if (f.id === 'phone' && !/^\+\d{8,15}$/.test(v.replace(/[\s().-]/g, ''))) return 'Please start with the country code, such as +91 98765 43210.';
+      if (f.type === 'date' && f.validity.rangeUnderflow) return 'Please choose today or a later date.';
+      if (f.type === 'file') {
+        const files = [...f.files];
+        if (files.length > 3) return 'Please select up to 3 files.';
+        const bad = files.find(x => !(f.id === 'cv' ? /\.pdf$/i : /\.(pdf|jpe?g|png)$/i).test(x.name));
+        if (bad) return f.id === 'cv' ? 'Please choose a PDF file.' : `"${bad.name}" is not a PDF, JPG or PNG file.`;
+        const big = files.find(x => x.size > MB5);
+        if (big) return `"${big.name}" is larger than 5 MB. Please choose a smaller file.`;
+        if (files.some(x => !x.size)) return 'This file is empty. Please choose another one.';
+      }
+      return '';
+    }
+    function checkStep(n) {
+      const bad = [];
+      if (n === 0 && !setError('roles', boxes().some(x => x.checked) ? '' : 'Please select at least one option.')) bad.push(boxes()[0]);
+      if (n === 1 && !setError('kochi', form.querySelector('[name=kochi]:checked') ? '' : 'Please choose Yes or No.')) bad.push(form.querySelector('[name=kochi]'));
+      steps[n].querySelectorAll('input[id], select, textarea').forEach(f => {
+        if (!$(f.id + '-err')) return;
+        if (!setError(f.id, f.closest('[hidden]:not(.step)') ? '' : problem(f))) bad.push(f);
+      });
+      if (!bad.length) return true;
+      bad.sort((a, b) => a.compareDocumentPosition(b) & 4 ? -1 : 1);
+      bad[0].focus({ preventScroll: true });
+      bad[0].closest('.field').scrollIntoView({ block: 'center', behavior: 'instant' });
+      return false;
+    }
+
+    const readFile = f => new Promise((ok, no) => {
+      const r = new FileReader();
+      r.onload = () => ok({ name: f.name, data: r.result.slice(r.result.indexOf(',') + 1) });
+      r.onerror = no;
+      r.readAsDataURL(f);
+    });
+
+    async function send() {
+      const fail = msg => { $('send-err').textContent = msg; $('send-err').hidden = false; };
+      $('send-err').hidden = true;
+      if (!FORM_URL) return fail('The form is not connected yet, so your application was not sent.');
+      sending = true;
+      $('next').disabled = $('prev').disabled = true;
+      $('next').textContent = 'Sending. Please keep this page open.';
+      try {
+        const d = { id: appId, trap: $('trap').value };
+        textFields().forEach(f => d[f.id] = f.value.trim());
+        d.roles = boxes().filter(x => x.checked).map(x => x.value).join(', ');
+        if (!$('other-tick').checked) d.other_field = '';
+        d.kochi = form.querySelector('[name=kochi]:checked').value;
+        d.consent = $('consent').checked ? 'Yes' : 'No';
+        d.future = $('future').checked ? 'Yes' : 'No';
+        d.cv = await readFile($('cv').files[0]);
+        d.files = await Promise.all([...$('files').files].map(readFile));
+        // Sent as plain text, because Google scripts do not accept other types from a website.
+        const res = await fetch(FORM_URL, { method: 'POST', body: JSON.stringify(d) });
+        if (!(await res.json()).ok) throw new Error('not saved');
+        form.reset();
+        showOther();
+        try { sessionStorage.removeItem(DRAFT); } catch (e) {}
+        appId = newId();
+        form.hidden = true;
+        $('thanks').hidden = false;
+        scrollTo({ top: 0, behavior: 'instant' });
+        $('thanks').querySelector('h2').focus({ preventScroll: true });
+      } catch (e) {
+        $('next').textContent = 'Submit application';
+        fail('We could not send your application. Your answers are still here. Please check your internet connection and try again in a few minutes.');
+      }
+      sending = false;
+      $('next').disabled = $('prev').disabled = false;
+    }
+
+    form.addEventListener('submit', e => {
+      e.preventDefault();
+      if (sending || !checkStep(step)) return;
+      if (step < steps.length - 1) showStep(step + 1, true); else send();
+    });
+    $('prev').addEventListener('click', () => showStep(step - 1, true));
+    form.addEventListener('input', e => {
+      showOther();
+      saveDraft();
+      const id = e.target.name === 'roles' || e.target.name === 'kochi' ? e.target.name : e.target.id;
+      if ($(id + '-err') && !$(id + '-err').hidden) setError(id, '');
+    });
+    loadDraft();
+
+    addEventListener('hashchange', route);
+    route(true);
+
+    $('skip').addEventListener('click', e => { e.preventDefault(); $('main').focus(); });
+    const onScroll = () => $('nav').classList.toggle('scrolled', scrollY > 55);
+    addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
+  </script>
+</body>
+</html>

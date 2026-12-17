@@ -3,7 +3,6 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link rel="canonical" href="https://xtent-innovations.com/contact.html">
   <title>Strategic Inquiry — Xtent Innovations</title>
   <meta name="description" content="Open a line with Xtent Innovations. For ROV OEMs, offshore operators, investors, research institutions and partners working in subsea and confined-environment robotics.">
   <link rel="icon" href="assets/logo.png" type="image/png">
@@ -179,6 +178,7 @@
       font-family: 'DM Sans', sans-serif; font-weight: 300; font-size: 1.02rem;
       line-height: 1.6; color: var(--text-2);
     }
+    .channel-note { font-size: 1.02rem; line-height: 1.6; color: var(--text-2); margin-top: 0.4rem; }
     .copy-row { display: flex; align-items: center; gap: 1rem; flex-wrap: wrap; margin-top: 0.6rem; }
     .copy-btn {
       font-family: 'IBM Plex Mono', monospace; font-size: 0.6rem;
@@ -235,6 +235,9 @@
     /* honeypot — visually removed, off-screen */
     .hp { position: absolute; left: -9999px; top: -9999px; height: 0; overflow: hidden; }
 
+    [hidden] { display: none !important; }
+    .job-panel { border-top: 1px solid var(--border-md); padding-top: 1.5rem; }
+    .job-panel p { font-size: 1.05rem; color: var(--navy); margin-bottom: 1.4rem; }
     .form-submit-row { margin-top: 0.6rem; }
     .form-disclaimer {
       font-family: 'IBM Plex Mono', monospace; font-size: 0.6rem;
@@ -321,7 +324,7 @@
     <ul class="nav-links">
       <li><a href="technology.html">Technology</a></li>
       <li><a href="industries.html">Industries</a></li>
-      <!-- <li><a href="company.html">Company</a></li> -->
+      <li><a href="company.html">Company</a></li>
       <li><a href="contact.html" class="nav-cta">Strategic Inquiry</a></li>
     </ul>
   </nav>
@@ -371,6 +374,12 @@
               IIMK Campus P.O., Kozhikode, Kerala 673570, India
             </div>
           </div>
+
+          <div class="channel-block">
+            <div class="channel-label">Careers</div>
+            <a href="careers.html#roles" class="channel-value" style="color: var(--red);">Explore roles at Xtent &rarr;</a>
+            <p class="channel-note">Please apply through the careers page, not by email.</p>
+          </div>
         </div>
 
         <!-- RIGHT: inquiry form -->
@@ -419,6 +428,7 @@
                   <option value="Offshore Operator">Offshore Operator</option>
                   <option value="Research Institution">Research Institution</option>
                   <option value="Media">Media</option>
+                  <option value="Job applicant">Job applicant</option>
                   <option value="Other">Other</option>
                 </select>
               </div>
@@ -428,16 +438,22 @@
                 <input type="text" id="segmentOther" name="segment_other" placeholder="Tell us how you'd describe yourself">
               </div>
 
-              <div class="field">
+              <!-- shown instead of the message box and Send button for job applicants -->
+              <div class="job-panel" id="jobPanel" aria-live="polite" hidden>
+                <p>Thank you for your interest in joining us. We take job applications only through our careers page.</p>
+                <a href="careers.html#roles" class="btn-primary">See all roles</a>
+              </div>
+
+              <div class="field" id="messageField">
                 <label for="message">Message</label>
                 <textarea id="message" name="message" placeholder="What would you like to discuss?"></textarea>
               </div>
 
-              <div class="form-submit-row">
+              <div class="form-submit-row" id="submitRow">
                 <button type="submit" class="btn-primary" id="submitBtn">Send inquiry</button>
               </div>
               <p class="form-error-msg" id="formError"></p>
-              <p class="form-disclaimer">
+              <p class="form-disclaimer" id="formDisclaimer">
                 Your details are sent directly to the Xtent founding team and used only to respond to your inquiry.
               </p>
             </form>
@@ -469,6 +485,7 @@
           <li><a href="technology.html">Technology</a></li>
           <li><a href="industries.html">Industries</a></li>
           <li><a href="company.html">Company</a></li>
+          <li><a href="careers.html">Careers</a></li>
           <li><a href="contact.html">Partner with Xtent</a></li>
         </ul>
         <p class="foot-copy">&copy; 2026 Xtent Innovations Pvt. Ltd.</p>
@@ -512,7 +529,13 @@
     const segment = document.getElementById('segment');
     const otherField = document.getElementById('otherField');
     const hiddenSubject = document.getElementById('hiddenSubject');
+    const isJob = () => segment.value === 'Job applicant';
     segment.addEventListener('change', () => {
+      document.getElementById('jobPanel').hidden = !isJob();
+      ['messageField', 'submitRow', 'formDisclaimer'].forEach(id => {
+        document.getElementById(id).hidden = isJob();
+      });
+      formError.classList.remove('show');
       const isOther = segment.value === 'Other';
       otherField.classList.toggle('hidden', !isOther);
       const label = segment.value || 'Inquiry';
@@ -528,6 +551,7 @@
 
     form.addEventListener('submit', async (e) => {
       e.preventDefault();
+      if (isJob()) return; // job applicants use the careers page
       formError.classList.remove('show');
       submitBtn.disabled = true;
       submitBtn.textContent = 'Sending…';

@@ -3,7 +3,6 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link rel="canonical" href="https://xtent-innovations.com/company.html">
   <title>Company — Xtent Innovations</title>
   <meta name="description" content="Xtent has resolved a longstanding constraint in robotic dexterity — snake-like agility with true portability. Built on more than a decade of research across India and the UK.">
   <link rel="icon" href="assets/logo.png" type="image/png">
@@ -386,7 +385,7 @@
     }
 
     /* ──────────────────────────────────────────────────
-       §5 — ROUTING BAND (editorial, 2-col)
+       §5 — MEDIA BAND (editorial, 2-col)
     ────────────────────────────────────────────────── */
     .routing-sec { background: var(--bg); padding: 9rem 0; }
     .routing-intro {
@@ -453,12 +452,12 @@
     .route-link:hover::after { margin-left: 0.6rem; }
 
     /* ──────────────────────────────────────────────────
-       MEDIA LIST — inline within routing band (01 · Media)
+       MEDIA LIST — inline within routing band (Media)
     ────────────────────────────────────────────────── */
     .media-list-wrap {
 	  position: relative;
-	  margin: 1.4rem 0 1.8rem;
-	  max-width: 40ch;
+	  margin: 0;
+	  max-width: none;
 	}
 	.media-list-wrap::after {
 	  content: '';
@@ -572,11 +571,15 @@
     }
 
     .cta-block {
-      text-align: center;
-      padding-top: 3rem;
-      border-top: 1px solid var(--border);
-      max-width: 1280px; margin: 0 auto;
+      width: 100%; max-width: 1280px; margin: 0 auto; padding: 0 4rem;
+      display: grid; grid-template-columns: 1fr 1fr;
     }
+    .cta-col {
+      display: flex; flex-direction: column; align-items: flex-start;
+      padding-right: 3rem;
+    }
+    .cta-col + .cta-col { padding-right: 0; padding-left: 3rem; border-left: 1px solid var(--border-md); }
+    .cta-col .btn-primary { margin-top: auto; }
     .cta-eye {
       font-family: 'IBM Plex Mono', monospace;
       font-size: 0.7rem; letter-spacing: 0.25em;
@@ -587,14 +590,12 @@
       font-family: 'Cormorant Garamond', serif;
       font-size: clamp(1.5rem, 2.4vw, 2rem); font-weight: 300;
       line-height: 1.2; letter-spacing: -0.005em;
-      max-width: 30ch; margin: 0 auto 0.6rem;
+      max-width: 26ch; margin: 0 0 0.8rem;
     }
     .cta-hl em { font-style: italic; color: var(--navy); }
-    .cta-conf {
-      font-family: 'IBM Plex Mono', monospace;
-      font-size: 0.72rem; letter-spacing: 0.06em;
-      color: var(--silver); margin: 0.8rem auto 1.8rem;
-      max-width: 50ch;
+    .cta-body {
+      font-size: 1rem; color: var(--text-2); line-height: 1.65;
+      max-width: 46ch; margin-bottom: 1.8rem;
     }
     .btn-primary {
       display: inline-block;
@@ -824,11 +825,10 @@
       .routing-grid { padding: 0 1.8rem; grid-template-columns: 1fr; }
       .route-col {
         border-right: none; padding-right: 0;
-        padding-bottom: 2.5rem; margin-bottom: 2.5rem;
-        border-bottom: 1px solid var(--border);
+        padding-bottom: 1rem;
       }
       .route-col + .route-col {
-        padding-left: 0; padding-bottom: 0;
+        padding-top: 0; padding-left: 0; padding-bottom: 0;
         margin-bottom: 0; border-bottom: none;
       }
       .media-list { max-width: 100%; }
@@ -838,7 +838,9 @@
       .backers-strip { grid-template-columns: 1fr; padding: 0 1.8rem; }
       .backer-item { border-right: none; border-bottom: 1px solid var(--border); min-height: auto; padding: 1.4rem 0; }
       .backer-item:last-child { border-bottom: none; }
-      .cta-block { padding: 2.5rem 1.8rem 0; }
+      .cta-block { padding: 0 1.8rem; grid-template-columns: 1fr; }
+      .cta-col { padding-right: 0; }
+      .cta-col + .cta-col { padding: 2.5rem 0 0; margin-top: 2.5rem; border-left: none; border-top: 1px solid var(--border-md); }
       .pubs-panel { padding: 3rem 1.8rem 4rem; }
       .pubs-panel-head { flex-direction: column; gap: 1rem; }
       .pubs-panel-close { align-self: flex-start; }
@@ -990,7 +992,7 @@
 
             <div class="founder-links">
               <a href="#" class="founder-link" target="_blank" rel="noopener">Google Scholar</a>
-              <a href="#" class="founder-link" target="_blank" rel="noopener">LinkedIn</a>
+              <a href="https://www.linkedin.com/in/ashwin-k-prabhakaran/" class="founder-link" target="_blank" rel="noopener">LinkedIn</a>
             </div>
           </div>
         </div>
@@ -1049,7 +1051,7 @@
 
             <div class="founder-links">
               <a href="#" class="founder-link" target="_blank" rel="noopener">Google Scholar</a>
-              <a href="#" class="founder-link" target="_blank" rel="noopener">LinkedIn</a>
+              <a href="https://www.linkedin.com/in/dr-ashithbabu/" class="founder-link" target="_blank" rel="noopener">LinkedIn</a>
             </div>
           </div>
         </div>
@@ -1204,15 +1206,18 @@
   <section class="routing-sec">
     <div class="routing-grid">
 
-      <!-- ROUTE 1 — MEDIA -->
+      <!-- MEDIA: introduction on the left, coverage list on the right -->
       <div class="route-col reveal d1">
-        <p class="route-eye">01 · Media</p>
+        <p class="route-eye">Media</p>
         <h3 class="route-title">Coverage, recognition, and conversations on Xtent.</h3>
         <p class="route-body">
           A selection of recent press, public events, and strategic engagements
           where Xtent's technology and direction have been featured.
         </p>
 
+      </div>
+
+      <div class="route-col reveal d2">
 		 <div class="media-list-wrap">
         <div class="media-list">
           <div class="media-item">
@@ -1245,22 +1250,6 @@
           </div>
          </div>
 		</div>
-      </div>
-
-      <!-- ROUTE 2 — CAREERS -->
-      <div class="route-col reveal d2">
-        <p class="route-eye">02 · Careers</p>
-        <h3 class="route-title">Engineering roles in robotics, control, and embedded systems.</h3>
-        <p class="route-body">
-          Xtent hires engineers who want to work on unsolved problems in
-          dexterous remote intervention. Current openings cover robotics,
-          control systems, embedded development, and software engineering,
-          based in Kochi or with UK presence.
-        </p>
-        <p class="route-stat">
-          ROBOTICS &nbsp;·&nbsp; CONTROL &nbsp;·&nbsp; EMBEDDED SYSTEMS &nbsp;·&nbsp; KOCHI &nbsp;·&nbsp; UK
-        </p>
-        <a href="careers.html" class="route-link">View open positions</a>
       </div>
 
     </div>
@@ -1309,16 +1298,24 @@
     </div>
 
     <div class="cta-block">
-      <p class="cta-eye reveal">Strategic Inquiry</p>
-      <h2 class="cta-hl reveal d1">
-        Partnership, investment, and research inquiries.
-      </h2>
-      <p class="cta-conf reveal d2">
-        Inquiries are reviewed by the founders. NDA available on request.
-        Investor and partnership materials shared on a selective basis.
-      </p>
-      <div class="reveal d3">
+      <div class="cta-col reveal">
+        <p class="cta-eye">Strategic Inquiry</p>
+        <h2 class="cta-hl">Partnership, investment, and research inquiries.</h2>
+        <p class="cta-body">
+          Inquiries are reviewed by the founders. NDA available on request.
+          Investor and partnership materials shared on a selective basis.
+        </p>
         <a href="contact.html" class="btn-primary">Contact</a>
+      </div>
+      <div class="cta-col reveal d1" id="careers">
+        <p class="cta-eye">Careers</p>
+        <h2 class="cta-hl">Let's push the boundaries of robotics together.</h2>
+        <p class="cta-body">
+          Building a great company takes every kind of skill: engineering,
+          business, management, design, and more. Whatever your background,
+          come and build it with us.
+        </p>
+        <a href="careers.html" class="btn-primary">View all roles</a>
       </div>
     </div>
   </section>
